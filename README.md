@@ -1,16 +1,114 @@
-# React + Vite
+# 🎮 React Tic-Tac-Toe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive Tic-Tac-Toe game built using React.js.
 
-Currently, two official plugins are available:
+This project demonstrates core React concepts including:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Components
+- Props
+- State Management
+- Event Handling
+- Conditional Rendering
+- Game Logic Implementation
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Live Demo
 
-## Expanding the ESLint configuration
+Add your deployed URL here:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+https://react-tic-tac-toe-one-chi.vercel.app/
+
+---
+
+## ✨ Features
+
+- Two-player gameplay (X vs O)
+- Winner detection
+- Draw detection
+- Responsive UI
+- Restart game functionality
+- Clean React component structure
+- Beginner-friendly codebase
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript (ES6+)
+- CSS3
+- HTML5
+
+---
+
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/PushkarAdhikari/react-tic-tac-toe.git
+```
+
+Move into the project directory:
+
+```bash
+cd react-tic-tac-toe
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm start
+
+---
+
+## 🎯 How to Play
+
+1. The game starts with Player X.
+2. Players take turns selecting empty cells.
+3. The first player to align three symbols horizontally, vertically, or diagonally wins.
+4. If all cells are filled without a winner, the game ends in a draw.
+5. Click the Restart button to begin a new game.
+
+---
+
+## 🧠 Game Logic
+
+The winner is determined by checking all possible winning combinations:
+
+```javascript
+const winningCombinations = [
+  [0,1,2],
+  [3,4,5],
+  [6,7,8],
+  [0,3,6],
+  [1,4,7],
+  [2,5,8],
+  [0,4,8],
+  [2,4,6]
+];
+```
+
+The game continuously evaluates these combinations after each move.
+
+---
+
+## 📚 React Concepts Used
+
+```
+
+## 👨‍💻 Author
+
+### Pushkar Adhikari
+
+GitHub:
+https://github.com/PushkarAdhikari
+
